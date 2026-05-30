@@ -86,7 +86,8 @@ I like to explore **how AI can bridge theory and application**, from fine-tuning
 
 | Project                     | Description                                                                           | Link                                                      |
 | --------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| **Local LLaMA RAG Project** | Local LLM system using LLaMA.cpp with RAG pipeline for efficient, offline question answering and document understanding | [Repo](https://github.com/Alhamza-Mohamed/llama.cpp_local_model) |
+| **1. Local LLaMA RAG Project** | Local LLM system using LLaMA.cpp with RAG pipeline for efficient, offline question answering and document understanding | [Repo](https://github.com/Alhamza-Mohamed/llama.cpp_local_model) |
+| **2. Naive Bayes Sentiment Classifier From Scratch**| Implemented a Multinomial Naive Bayes sentiment classifier from scratch in Python, including preprocessing, vocabulary building, word-frequency counting, priors, Laplace smoothing, log-score prediction, and evaluation. | [Repo](https://github.com/Alhamza-Mohamed/Naive-Bayes-Sentiment-Classifier)
 
 ---
 
