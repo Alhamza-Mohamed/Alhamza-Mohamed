@@ -93,9 +93,8 @@ I like to explore **how AI can bridge theory and application**, from fine-tuning
 
 ## 📊 Contribution Activity
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alhamza-Mohamed&theme=react-dark" width="100%" alt="Alhamza's GitHub Activity Graph" />
-</div>
+[![Alhamza's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Alhamza-Mohamed&theme=react-dark)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+
 
 
 ## 📈 GitHub Stats
