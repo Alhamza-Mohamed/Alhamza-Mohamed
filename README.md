@@ -17,7 +17,7 @@
 
 ## 🧠 About Me
  
-I'm a Computer Engineer focused on **LLM applications, NLP and backend systems**. I like understanding how things work underneath, so I build pieces such as retrieval pipelines and text classifiers myself.
+I'm a Computer Engineer focused on **LLM applications, Machine learning, NLP and Backend systems**. I like understanding how things work underneath, so I build pieces such as retrieval pipelines and text classifiers myself.
  
 - 🔭 Building with RAG, tool-calling agents and local inference
 - 🌱 Studying attention models and the Hugging Face LLM course
