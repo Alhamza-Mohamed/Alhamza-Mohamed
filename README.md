@@ -1,8 +1,8 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Alhamza%20Mohamed&fontSize=50&fontColor=58a6ff&fontAlignY=40&desc=ML%20Engineer%20%7C%20NLP%20%7C%20LLM%20Specialist&descColor=8b949e&descAlignY=60&animation=fadeIn" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=18\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Building+intelligent+NLP+systems+%F0%9F%A7%A0;Fine-tuning+LLMs+for+real-world+tasks+%F0%9F%A4%96;Transforming+raw+text+into+actionable+insights+%F0%9F%93%8A;Exploring+AI+intersections+with+math+and+engineering+%F0%9F%94%96;Open+to+collaborate+on+AI+research+%26+products+%F0%9F%9A%80)](https://git.io/typing-svg)
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Alhamza%20Mohamed&fontSize=50&fontColor=58a6ff&fontAlignY=40&desc=AI%2FML%20Engineer%20%7C%20NLP%20%7C%20LLM%20Applications&descColor=8b949e&descAlignY=60&animation=fadeIn" />
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=18\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Building+RAG+systems+and+LLM+agents;Running+LLMs+locally+with+llama.cpp;Turning+raw+text+into+useful+answers;Open+to+AI%2FML+engineering+roles)](https://git.io/typing-svg)
 
 <br/>
 
@@ -16,78 +16,36 @@
 ---
 
 ## 🧠 About Me
-
-```python
-alhamza = {
-    "role":       "ML Engineer & NLP/LLM Specialist",
-    "focus":      ["Large Language Models", "NLP Pipelines", "Deep Learning"],
-    "approach":   "Systems thinking + hands-on engineering",
-    "interests":  ["LLM Fine-tuning", "RAG Systems", "Text Understanding", "AI-Physics-Engineering Integration"],
-    "currently":  "Building production-grade AI systems that learn and reason over complex data",
-    "contact":    "alhamza.mohamed64@gmail.com"
-}
-```
-
-I like to explore **how AI can bridge theory and application**, from fine-tuning LLMs for practical tasks to designing efficient NLP pipelines. I also enjoy **connecting AI with other domains**, like math, physics, and systems engineering.
-
-## ⚡ Currently
-
-- Studying **advanced NLP & representation learning**
-- Exploring **efficient LLM deployment & optimization**
-
----
-
-
-## 🤖 Core Expertise
-
-<div align="center">
-
-### 🔬 NLP & LLMs
-
-![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-FFD21E?style=for-the-badge\&logoColor=black)
-![LLaMA](https://img.shields.io/badge/LLaMA-FF6B35?style=for-the-badge\&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge\&logo=spacy\&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge\&logoColor=white)
-
-### 🧬 Deep Learning & ML
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge\&logoColor=white)
-
-### 📊 Data Science
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-77AADD?style=for-the-badge\&logoColor=white)
-
-### 🚀 Deployment & DevOps
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI/CD-0A0A0A?style=for-the-badge\&logo=githubactions\&logoColor=white)
-
-### 🗃️ Languages & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=c-sharp\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-
-</div>
+ 
+I'm a Computer Engineer focused on **LLM applications, NLP and backend systems**. I like understanding how things work underneath, so I build pieces such as retrieval pipelines and text classifiers myself.
+ 
+- 🔭 Building with RAG, tool-calling agents and local inference
+- 🌱 Studying attention models and the Hugging Face LLM course
+- 💼 Open to AI/ML engineering roles, in Cairo/Giza or remote
 
 ---
 
 ## 🚀 Featured Projects
-
-| Project                     | Description                                                                           | Link                                                      |
-| --------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| **1. Local LLaMA RAG Project** | Local LLM system using LLaMA.cpp with RAG pipeline for efficient, offline question answering and document understanding | [Repo](https://github.com/Alhamza-Mohamed/llama.cpp_local_model) |
-| **2. Naive Bayes Sentiment Classifier From Scratch**| Implemented a Multinomial Naive Bayes sentiment classifier from scratch in Python, including preprocessing, vocabulary building, word-frequency counting, priors, Laplace smoothing, log-score prediction, and evaluation. | [Repo](https://github.com/Alhamza-Mohamed/Naive-Bayes-Sentiment-Classifier)
+ 
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**DigiTask Agent**](https://github.com/Alhamza-Mohamed/digitask-agent) | Tool-calling agent with multi-step execution, provider fallback, and time and token limits | Python, LangChain, FastAPI |
+| [**Local RAG API**](https://github.com/Alhamza-Mohamed/rag-fastapi-llamacpp) | Answers questions from local documents using semantic retrieval, source attribution and a local LLM | FastAPI, llama.cpp, Sentence Transformers |
+| [**Naive Bayes Sentiment Classifier**](https://github.com/Alhamza-Mohamed/Naive-Bayes-Sentiment-Classifier) | Multinomial Naive Bayes built from scratch, with Laplace smoothing and log-probability scoring | Python |
+| [**N-gram Language Model**](https://github.com/Alhamza-Mohamed/nlp-n-gram-language-model) | Bigram model with smoothing, perplexity evaluation and next-word prediction | Python |
+ 
+### 📈 Machine Learning
+ 
+| Project | What it does |
+| --- | --- |
+| [**Stroke Prediction**](https://github.com/Alhamza-Mohamed/stroke-prediction) | Compares 5 classifiers on imbalanced data using SMOTE; best recall 78% (at 13% precision) |
+| [**Mobile Price Prediction**](https://github.com/Alhamza-Mohamed/cellphone-price-prediction) | Compares tree-based regression models on a small dataset (161 phones) |
+ 
+### 📚 Learning in Public
+ 
+- [Asynchronous Programming](https://github.com/Alhamza-Mohamed/asynchronous-programming): notes and experiments on `asyncio`
+- [LLM Engineering](https://github.com/Alhamza-Mohamed/LLM-engineering): LangChain lessons and RAG design notes
+- [NLP & LLM](https://github.com/Alhamza-Mohamed/NLP-LLM): coursework and labs
 
 ---
 
@@ -110,7 +68,6 @@ I like to explore **how AI can bridge theory and application**, from fine-tuning
 <div align="center">
 
 I'm always open to discussing **NLP research**, **LLM applications**, or **ML engineering** opportunities.
-I love diving into **production-ready AI systems** while keeping a **scientific and systems-oriented mindset**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Alhamza-Mohamed)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alhamza.mohamed64@gmail.com)
