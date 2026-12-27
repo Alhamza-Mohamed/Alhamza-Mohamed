@@ -40,6 +40,7 @@ I'm a Computer Engineer focused on **LLM applications, Machine learning, NLP and
 | --- | --- |
 | [**Stroke Prediction**](https://github.com/Alhamza-Mohamed/stroke-prediction) | Compares 5 classifiers on imbalanced data using SMOTE; best recall 78% (at 13% precision) |
 | [**Mobile Price Prediction**](https://github.com/Alhamza-Mohamed/cellphone-price-prediction) | Compares tree-based regression models on a small dataset (161 phones) |
+| [**Wine Quality Classification**](https://github.com/Alhamza-Mohamed/wine-quality-classification) | Compares SVM, Random Forest, and Logistic Regression for multi-class wine quality prediction, using outlier removal, scaling, and SMOTE. |
  
 ### 📚 Learning in Public
  
