@@ -47,7 +47,7 @@ I'm a Computer Engineer focused on **LLM applications, Machine learning, NLP and
 - [Asynchronous Programming](https://github.com/Alhamza-Mohamed/asynchronous-programming): notes and experiments on `asyncio`
 - [LLM Engineering](https://github.com/Alhamza-Mohamed/LLM-engineering): LangChain lessons and RAG design notes
 - [NLP & LLM](https://github.com/Alhamza-Mohamed/NLP-LLM): coursework and labs
-
+- [Hands-On Machine Learning](https://github.com/Alhamza-Mohamed/Hands-on-machine-learning-course): chapter notebooks and study notes on classic ML with scikit-learn
 ---
 
 ## 📊 Contribution Activity
